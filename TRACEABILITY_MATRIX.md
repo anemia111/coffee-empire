@@ -96,7 +96,11 @@ SCREEN-101〜116 は本作の案。Phase 02 の参考作品の画面 ID（SCREEN
 
 ## Phase 06 のアーキテクチャ選定案
 
-ARCH-601〜606 は本作の技術・アーキテクチャ案の判断単位。[選定案の対応表](docs/architecture/ARCHITECTURE_SELECTION_DRAFT.md#architecture-trace) に、各案から関連 SPEC、SCREEN、MODEL ID と未確定事項への対応を記録した。実装・構成・デプロイは未着手。
+ARCH-601〜606 は本作の技術・アーキテクチャ案の判断単位。[選定案の対応表](docs/architecture/ARCHITECTURE_SELECTION_DRAFT.md#architecture-trace) に、各案から関連 SPEC、SCREEN、MODEL ID と未確定事項への対応を記録した。
+
+## Phase 07 の公開基盤
+
+[Phase 07 受入基準 P07-01〜06](docs/deployment/PHASE_07_REPORT.md#e-受入基準) は [DEC-013〜014](DECISION_LOG.md) の公開範囲をワークフロー、ビルド、ブラウザ検証、公開先に結びつける。ゲーム仕様の受入結果は各仕様の実装時に記録する。
 
 ## 後続の追跡欄
 

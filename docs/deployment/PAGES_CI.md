@@ -4,6 +4,8 @@
 
 オーナーが `coffee-empire` リポジトリと確認ページの公開を承認しました。[DEC-014](../../DECISION_LOG.md)。リポジトリ変数 `PAGES_DEPLOY_ENABLED` が厳密に `true` のとき、検証済みの main から配信できます。
 
+配信元は GitHub Actions です。`github-pages` 環境は `main` を許可し、公開変数を `true` に設定しています。[公開ページ](https://anemia111.github.io/coffee-empire/) · [実環境の確認記録](PHASE_07_REPORT.md)
+
 ## 検証と停止箇所
 
 main への push、main 向け PR、手動実行で CI を実行します。`.node-version` と lockfile を使い `npm ci`、`npm run check`、Chromium の導入、`/<repository-name>/` 向けビルド、`npm run test:integration`、`npm run test:e2e` を順に実行します。いずれかに失敗すると後続は停止します。開発端末の Windows ではアプリケーション制御が Vite のネイティブモジュールをブロックしたため、ビルドとブラウザテストの検証には GitHub Actions の Ubuntu 環境を使用します。
